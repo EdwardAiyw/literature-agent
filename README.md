@@ -1,10 +1,18 @@
 # Literature Agent
 
-把研究主题变成可追踪的每日文献邮件。
+**输入一个研究主题，每天收到去重后的论文邮件，并将文献归档到 Zotero 或 Obsidian。**
 
-[English](README.en.md) · [Windows 下载](https://github.com/EdwardAiyw/literature-agent/releases/tag/v0.3.0-rc.7) · [服务器部署](docs/SERVER_DEPLOYMENT.md) · [使用指南](docs/WINDOWS_USER_GUIDE.md) · [反馈](https://github.com/EdwardAiyw/literature-agent/issues)
+[Windows 下载](https://github.com/EdwardAiyw/literature-agent/releases/tag/v0.3.0-rc.7) · [查看实际日报样例](docs/examples/daily-digest.md) · [服务器部署](docs/SERVER_DEPLOYMENT.md) · [English](README.en.md)
 
-Literature Agent 是面向个人研究者的开源文献助手。输入研究主题、日期和来源后，它会检索论文、合并跨来源记录、筛选相关文献、生成研究摘要，并保留结果、运行过程和邮件投递记录。当前源码支持在正常检索无新增时暂停订阅，并完整汇总历次成功推送的文献。支持 Windows 本机使用和自有 Linux 服务器常驻运行。
+Literature Agent 是面向个人研究者的开源文献助手。设定主题、时间范围和文献来源后，它会检索论文、合并重复记录、按相关性筛选，并把论文简报、原文链接和可用的 Zotero 标识符发到邮箱。支持 Windows 本机运行和 Linux 自部署。
+
+> **实际日报节选 · RAG 文献追踪**
+>
+> 本次新增 **3 篇**，合并重复记录 **27 条**，排除历史已推送 **83 篇**。其中 [IGMiRAG](https://arxiv.org/abs/2602.07525v1) 的简报记录了作者报告的 EM、F1 提升和 token 成本。[阅读完整脱敏样例](docs/examples/daily-digest.md)
+
+![新版研究工作台，左侧显示论文结果、阅读筛选和搜索，右侧显示执行状态与新建任务表单](docs/images/workbench-preview.png)
+
+_新版工作台开发预览，使用公开论文演示。Windows 下载入口对应当前发布的 RC7。_
 
 ## 版本与使用方式
 

@@ -1,10 +1,18 @@
 # Literature Agent
 
-Turn a research topic into a traceable daily literature digest.
+**Track a research topic, get a deduplicated paper digest by email, and archive the results in Zotero or Obsidian.**
 
-[中文](README.md) · [Windows download](https://github.com/EdwardAiyw/literature-agent/releases/tag/v0.3.0-rc.7) · [Server deployment](docs/SERVER_DEPLOYMENT.md) · [Issues](https://github.com/EdwardAiyw/literature-agent/issues)
+[Windows download](https://github.com/EdwardAiyw/literature-agent/releases/tag/v0.3.0-rc.7) · [Sample from a real digest (Chinese)](docs/examples/daily-digest.md) · [Server deployment](docs/SERVER_DEPLOYMENT.md) · [中文](README.md)
 
-Literature Agent is an open-source assistant for individual researchers. It searches scholarly sources, merges duplicate records, screens relevance, generates research briefs, and records results and email deliveries. Current source can pause a subscription after a healthy search yields no new papers and synthesize its entire successful digest history. Run it on a Windows computer or your own Linux server. The UI and linked operational guides are primarily in Chinese.
+Literature Agent is an open-source assistant for individual researchers. Set a topic, date range, and sources to receive research briefs, original paper links, and available Zotero identifiers. Run it on Windows or a self-hosted Linux server. The interface and sample digest are in Chinese.
+
+> **From a real RAG digest**
+>
+> The run selected **3 papers**, merged **27 duplicate records**, and excluded **83 papers** from previous deliveries. The brief for [IGMiRAG](https://arxiv.org/abs/2602.07525v1) summarizes the authors' reported EM and F1 gains and token costs. [Read the sanitized example](docs/examples/daily-digest.md)
+
+![Development preview of the research workbench with paper results, reading filters, run status, and the new task form](docs/images/workbench-preview.png)
+
+_Development preview with public papers. The Windows download links to the published RC7 installer._
 
 ## Choose a runtime
 
