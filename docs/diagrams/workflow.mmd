@@ -1,0 +1,40 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  flowchart:
+    htmlLabels: false
+    curve: linear
+    nodeSpacing: 16
+    rankSpacing: 24
+    padding: 8
+    wrappingWidth: 250
+    diagramPadding: 16
+  themeVariables:
+    fontFamily: '"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif'
+    fontSize: 16px
+    lineColor: '#557089'
+    edgeLabelBackground: '#F5F8FC'
+---
+flowchart TD
+    accTitle: Literature Agent 文献工作流程
+    accDescr: 单次任务和每日订阅共用多源检索、去重、相关性筛选和简报生成。论文可在工作台阅读或导入 Zotero。成功投递的日报可同步至 Obsidian，论文也会登记为已推送。正常运行无新增时暂停订阅并汇总历史日报。
+
+    Start["单次任务或每日订阅<br/>设置主题、时间和来源"]
+    Start --> Search["多源检索<br/>生成检索式并查询"]
+    Search --> Filter["去重与相关性筛选<br/>订阅排除已推送论文"]
+    Filter --> Brief["生成并保存论文简报<br/>可选证据核查"]
+    Brief --> Read["工作台阅读<br/>简报、摘要与原文"]
+    Brief -->|"订阅有新增"| Digest["发送邮件日报<br/>成功后登记已推送"]
+    Brief -->|"正常运行零篇"| Summary["暂停订阅<br/>通知与历史汇总"]
+    Read -.-> Zotero["Zotero<br/>导入论文"]
+    Digest -.->|"已投递"| Obsidian["Obsidian<br/>同步日报和笔记"]
+
+    classDef entry fill:#153A5A,stroke:#153A5A,color:#FFFFFF
+    classDef step fill:#EAF3FA,stroke:#6287A7,color:#122D45
+    classDef output fill:#E5F4ED,stroke:#50816A,color:#123F30
+    classDef pause fill:#FFF0CF,stroke:#A4691B,color:#573609
+    class Start entry
+    class Search,Filter,Brief,Read step
+    class Zotero,Digest,Obsidian output
+    class Summary pause
